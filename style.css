@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f4f4;
+    margin: 20px;
+}
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+th {
+    background-color: #333;
+    color: #fff;
+}
+.btn {
+    text-decoration: none;
+    padding: 5px 10px;
+    margin: 2px;
+    background-color: #28a745;
+    color: white;
+    border-radius: 3px;
+}
+.btn.edit { background-color: #007bff; }
+.btn.delete { background-color: #dc3545; }
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
